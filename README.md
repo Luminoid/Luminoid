@@ -2,7 +2,7 @@
 
 I build iOS apps for iPhone, iPad, and Mac, and the open-source Swift frameworks behind them.
 
-🌐 [luminoid.dev](https://luminoid.dev) · ✍️ [blog.luminoid.dev](https://blog.luminoid.dev)
+🌐 [luminoid.dev](https://luminoid.dev) · <img src="assets/blog.png" width="16" alt=""> [blog.luminoid.dev](https://blog.luminoid.dev)
 
 ## 📱 iOS & Mac Apps
 
@@ -27,16 +27,19 @@ I build iOS apps for iPhone, iPad, and Mac, and the open-source Swift frameworks
 | | Tool | Description | Links |
 |:-:|------|-------------|-------|
 | <img src="assets/monolith.png" width="64" alt="Monolith icon"> | **Monolith** | CLI that scaffolds iOS apps, Swift Packages, and Swift CLIs from production-grade templates, with 25 optional app features and App Store-ready configuration | [GitHub](https://github.com/Luminoid/Monolith) · [Swift Package Index](https://swiftpackageindex.com/Luminoid/Monolith) |
-| <img src="assets/tethersnap.png" width="64" alt="Tethersnap icon"> | **Tethersnap** | Mac app and CLI that export photos and videos from game consoles, cameras, and drives, where macOS has no native support: Switch 2 and Switch over USB, any PTP camera, and PS5, PS4, Switch SD, and camera cards from disk; thumbnail grid grouped by game or folder, byte-exact exports, a filename-date fixer, notarized DMG | [GitHub](https://github.com/Luminoid/Tethersnap) |
+| <img src="assets/tethersnap.png" width="64" alt="Tethersnap icon"> | **Tethersnap** | Export original photos and videos from consoles, cameras and drives to your Mac. Restore capture dates and convert WebM and MKV clips to MP4. | [GitHub](https://github.com/Luminoid/Tethersnap) · [Download for Mac](https://github.com/Luminoid/Tethersnap/releases/latest) |
+| <img src="assets/filestudio.png" width="64" alt="File Studio icon"> | **File Studio** | Browse folders, play and convert media, and edit PDFs offline on your Mac. | [GitHub](https://github.com/Luminoid/FileStudio) · [Download for Mac](https://github.com/Luminoid/FileStudio/releases/latest) |
 
 ## 🌐 Web projects
 
-- 🎵 [**Genryu**](https://genre.luminoid.dev): a family tree of popular music, 91 genres with their origins, lineage, key artists and records, and a synthesized sketch of each sound ([source](https://github.com/Luminoid/genryu))
-- 🎬 [**Agamotto**](https://timeline.luminoid.dev): watch order for eleven film and TV franchises, from Marvel to Westeros, with IMDb, Douban and Rotten Tomatoes ratings ([source](https://github.com/Luminoid/agamotto))
-- 🎸 [**Nagori**](https://guitar.luminoid.dev): guitar chords and tabs with synthesized playback, video sync and practice tools, bring your own songs ([source](https://github.com/Luminoid/nagori))
-- 📷 [**LensDB**](https://lens.luminoid.dev): comparison chart for 700+ mirrorless lenses across 20 brands ([source](https://github.com/Luminoid/lens-db))
-- 📜 [**Echoes**](https://echoes.luminoid.dev): 2,000+ curated quotes in English and Chinese ([source](https://github.com/Luminoid/echoes))
-- 🔭 [**Spectral Lab**](https://lab.luminoid.dev): interactive optics and astrophysics visualizations ([source](https://github.com/Luminoid/spectral-lab))
+| | Project | Description | Links |
+|:-:|-----|-------------|-------|
+| <img src="assets/genryu.png" width="64" alt="Genryu icon"> | **Genryu** | A family tree of popular music, 91 genres with their origins, lineage, key artists and records, and a synthesized sketch of each sound | [Website](https://genre.luminoid.dev) · [GitHub](https://github.com/Luminoid/genryu) |
+| <img src="assets/agamotto.png" width="64" alt="Agamotto icon"> | **Agamotto** | Watch order for eleven film and TV franchises, from Marvel to Westeros, with IMDb, Douban and Rotten Tomatoes ratings | [Website](https://timeline.luminoid.dev) · [GitHub](https://github.com/Luminoid/agamotto) |
+| <img src="assets/nagori.png" width="64" alt="Nagori icon"> | **Nagori** | Guitar chords and tabs with synthesized playback, video sync and practice tools. Bring your own songs. | [Website](https://guitar.luminoid.dev) · [GitHub](https://github.com/Luminoid/nagori) |
+| <img src="assets/lensdb.png" width="64" alt="LensDB icon"> | **LensDB** | Comparison chart for 700+ mirrorless lenses across 20 brands | [Website](https://lens.luminoid.dev) · [GitHub](https://github.com/Luminoid/lens-db) |
+| <img src="assets/echoes.png" width="64" alt="Echoes icon"> | **Echoes** | 2,000+ curated quotes in English and Chinese | [Website](https://echoes.luminoid.dev) · [GitHub](https://github.com/Luminoid/echoes) |
+| <img src="assets/spectral-lab.png" width="64" alt="Spectral Lab icon"> | **Spectral Lab** | Interactive optics and astrophysics visualizations | [Website](https://lab.luminoid.dev) · [GitHub](https://github.com/Luminoid/spectral-lab) |
 
 ---
 
